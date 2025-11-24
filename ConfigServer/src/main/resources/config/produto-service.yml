@@ -1,0 +1,13 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: produto-service
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/vendas
+      database: vendas
+      auto-index-creation: true
+
+application-version: 1.0
